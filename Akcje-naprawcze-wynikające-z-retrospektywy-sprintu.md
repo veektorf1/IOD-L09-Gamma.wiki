@@ -1,5 +1,3 @@
-Welcome to the IOD-L09-Gamma wiki!
-
 Akcje naprawcze wynikające z retrospektywy sprintu:
 
 1. Lepszy podział zadań
